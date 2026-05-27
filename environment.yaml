@@ -1,0 +1,22 @@
+name: DAISI
+channels:
+  - pytorch
+  - nvidia
+  - conda-forge
+dependencies:
+  - python=3.10
+  - pytorch==2.1.0
+  - pytorch-cuda=12.1
+  - numpy==1.26.4
+  - ipykernel
+  - jupyterlab
+  - ipywidgets
+  - jupyter
+  - matplotlib
+  - wandb
+  - tqdm
+  - pyfftw
+  - netcdf4
+  - scipy
+  - joblib
+  - ffmpeg
