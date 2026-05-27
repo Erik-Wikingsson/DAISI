@@ -2,11 +2,9 @@
 results/*
 .DS_Store
 wandb
-*.png
 *.nc
 *.npy
 *.csv
-*.gif
 *.mp4
 slurm*
 plots
