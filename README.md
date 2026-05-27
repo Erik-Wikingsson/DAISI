@@ -16,7 +16,7 @@ Data assimilation (DA) is a cornerstone of scientific and engineering applicatio
 ![DAISI Results](figures/animation.gif)
 
 ## Setup
-This repository enables training and assimilation with DAISI on the Surface Quasi-Geostrophic (SQG) model.
+This repository enables training and assimilation with DAISI on the [Surface Quasi-Geostrophic (SQG)](https://github.com/jswhit/sqgturb) model.
 1. `git clone git@github.com:Erik-Wikingsson/DAISI.git`
 2. `cd DAISI`
 3. Create a mamba environment with all of the necessary dependencies by running
