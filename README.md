@@ -34,7 +34,7 @@ Then edit `.env` and set the required paths.
 ```bash
 bash data/SQG/gen_data_interactive.sh
 ```
-6. Download a checkpoint for a pre-trained flow matching model or use `unconditional_generation/scripts/train.sh` to train an unconditional flow matching model.
+6. Use a checkpoint for a pre-trained flow matching model ([daisi_checkpoints/](https://github.com/Erik-Wikingsson/DAISI/tree/main/daisi_checkpoints)) or use `unconditional_generation/scripts/train.sh` to train an unconditional flow matching model.
 7. Run data assimilation in `assimilation/assimilate.ipynb` or with `assimilation/scripts/DAISI.sh`
 
 ## Project Structure
